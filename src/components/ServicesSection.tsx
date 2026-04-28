@@ -23,7 +23,7 @@ const ServicesSection: React.FC<ServicesSectionProps> = ({ title, services }) =>
           {services.map((service, index) => (
             <div 
               key={service.name + index}
-              className="group p-8 bg-white rounded-3xl shadow-sm hover:shadow-xl border border-blue-100 transition-all duration-300 transform hover:-u-translate-y-2 flex flex-col items-center"
+              className="group p-8 bg-white rounded-3xl shadow-sm hover:shadow-xl border border-blue-100 transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center"
             >
               <div className="w-20 h-20 bg-blue-50 rounded-2xl flex items-center justify-center text-4xl mb-6 group-hover:bg-blue-100 transition-colors duration-300">
                 {service.icon || '🏥'}

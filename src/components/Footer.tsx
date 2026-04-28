@@ -57,7 +57,7 @@ const Footer: React.FC = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-gray-200 text-center">
-          <p className="text-gray-500 text-sm">
+          <p className="text-gray-500 text-sm" suppressHydrationWarning>
             © {new Date().getFullYear()} Mira Clinics Chennai. All rights reserved. Professional healthcare services.
           </p>
         </div>
